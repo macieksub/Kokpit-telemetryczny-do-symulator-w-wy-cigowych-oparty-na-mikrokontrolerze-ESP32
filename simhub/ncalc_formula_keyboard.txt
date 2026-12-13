@@ -1,0 +1,33 @@
+'SH;' +
+format(isnull([CarSettings_CurrentDisplayedRPMPercent], 0.0), '0') + ';' +
+isnull([DataCorePlugin.GameData.NewData.Flag_Green], 0) + ';' +
+isnull([DataCorePlugin.GameData.NewData.Flag_Yellow], 0) + ';' +
+isnull([DataCorePlugin.GameData.NewData.Flag_Blue], 0) + ';' +
+isnull([DataCorePlugin.GameData.NewData.Flag_White], 0) + ';' +
+isnull([DataCorePlugin.GameData.NewData.Flag_Black], 0) + ';' +
+isnull([DataCorePlugin.GameData.NewData.SpotterCarLeft], 0) + ';' +
+isnull([DataCorePlugin.GameData.NewData.SpotterCarRight], 0) + ';' +
+format(isnull([DataCorePlugin.GameData.NewData.Throttle], 0.0), '0') + ';' +
+format(isnull([DataCorePlugin.GameData.NewData.Brake], 0.0), '0') + ';' +
+format(isnull([DataCorePlugin.GameData.NewData.Clutch], 0.0), '0') + ';' +
+isnull([DataCorePlugin.GameData.NewData.ABSActive], 0) + ';' +
+isnull([DataCorePlugin.GameData.NewData.TCActive], 0) + ';' +
+format(isnull([DataCorePlugin.GameData.NewData.AccelerationSway], 0.0), '0.00') + ';' +
+format(isnull([DataCorePlugin.GameData.NewData.AccelerationSurge], 0.0), '0.00') + ';' +
+format(isnull([DataCorePlugin.GameData.NewData.TyrePressureFrontLeft], 27.4), '0.0') + ';' +
+format(isnull([DataCorePlugin.GameData.NewData.TyrePressureFrontRight], 27.6), '0.0') + ';' +
+format(isnull([DataCorePlugin.GameData.NewData.TyrePressureRearLeft], 27.1), '0.0') + ';' +
+format(isnull([DataCorePlugin.GameData.NewData.TyrePressureRearRight], 27.3), '0.0') + ';' +
+format(isnull([DataCorePlugin.GameData.NewData.TyreTemperatureFrontLeft], 85.0), '0') + ';' +
+format(isnull([DataCorePlugin.GameData.NewData.TyreTemperatureFrontRight], 88.0), '0') + ';' +
+format(isnull([DataCorePlugin.GameData.NewData.TyreTemperatureRearLeft], 82.0), '0') + ';' +
+format(isnull([DataCorePlugin.GameData.NewData.TyreTemperatureRearRight], 84.0), '0') + ';' +
+format(isnull([DataCorePlugin.GameData.NewData.Fuel], 20.0), '0.0') + ';' +
+format(isnull([DataCorePlugin.Computed.Fuel_LitersPerLap], 2.50), '0.00') + ';' +
+format(isnull([DataCorePlugin.Computed.Fuel_RemainingLaps], 8.0), '0.0') + ';' +
+format(isnull([DataCorePlugin.GameData.NewData.BrakeBias], 54.5), '0.0') + ';' +
+isnull([DataCorePlugin.GameData.NewData.TCLevel], 3) + ';' +
+isnull([DataCorePlugin.GameData.NewData.ABSLevel], 2) + ';' +
+format(isnull([PersistantTrackerPlugin.SessionBestLiveDeltaSeconds], 0.0), '+0.00;-0.00;+0.00') + ';' +
+isnull([DataCorePlugin.GameData.NewData.PitLimiterOn], 0) + ';' +
+isnull([InputStatus.KeyboardReaderPlugin.M], 0) + '\n'
