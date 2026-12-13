@@ -1,0 +1,2 @@
+# Kokpit telemetryczny (ESP32 + SimHub) dla Fanatec CSL DD
+Kokpit telemetryczny zbudowany na mikrokontrolerze ESP32 i wydrukowany w 3D, przeznaczony do bazy kierownicy Fanatec CSL DD, współpracujący z programem SimHub. Projekt zrealizowany w ramach przedmiotu Interdyscyplinarny projekt naukowy na Wydziale Elektrotechniki i Informatyki Politechniki Lubelskiej. Na bocznej ściance obudowy umieszczono dodatkowo wypukły napis sim hub w alfabecie Braille'a zwiększający dostępność urządzenia dla osób z niepełnosprawnościami.
